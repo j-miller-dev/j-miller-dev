@@ -13,7 +13,7 @@
 
 ## ⚡ What I'm about
 
-I learn by shipping. Every project here is something I actually deployed, tested and used, not a tutorial clone. I work on the freight depot floor by day and write code on my own time, so I build for the people who'll really use it.
+I learn by shipping. Every project here is something I actually deployed, tested and used, not a tutorial clone. I teach myself whatever the next project needs, and I build for the people who'll really use it.
 
 - 🛠️ **Full stack, end to end:** database design, APIs, polished UI, Docker, deployment and backups.
 - 🌱 **Always levelling up:** Laravel, React with Inertia, TypeScript and the Next.js ecosystem.
